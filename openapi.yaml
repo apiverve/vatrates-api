@@ -5,8 +5,10 @@ info:
     VAT Rates is a European VAT rates API: send a two-letter country code and
     get the current VAT rates for that country as JSON, with the full standard,
     reduced, super-reduced and parking set for EU members plus the UK, and
-    standard rates for non-EU countries such as Switzerland and Norway. Paid
-    plans add historical rates by date and regional exceptions by postcode.
+    standard VAT/GST rates for non-EU countries such as Switzerland, Norway,
+    Canada, India, Japan, Australia, Singapore, the UAE, Saudi Arabia and
+    Turkey. Paid plans add historical rates by date and regional exceptions by
+    postcode.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -32,7 +34,9 @@ paths:
           schema:
             type: string
           required: true
-          description: ISO 2-letter country code (e.g., DE, FR, ES)
+          description: >-
+            ISO 2-letter country code (e.g., DE, FR, ES). EL, XI, 3-letter codes
+            and English country names are also accepted
           example: DE
         - name: date
           in: query
