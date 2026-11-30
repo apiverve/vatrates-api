@@ -1,7 +1,7 @@
 {
   "name": "@apiverve/vatrates",
-  "version": "1.2.6",
-  "description": "VAT Rates is a European VAT rates API: send a two-letter country code and get the current VAT rates for that country as JSON, with the full standard, reduced, super-reduced and parking set for EU members plus the UK, and standard rates for non-EU countries such as Switzerland and Norway. Paid plans add historical rates by date and regional exceptions by postcode.",
+  "version": "1.2.7",
+  "description": "VAT Rates is a European VAT rates API: send a two-letter country code and get the current VAT rates for that country as JSON, with the full standard, reduced, super-reduced and parking set for EU members plus the UK, and standard VAT/GST rates for non-EU countries such as Switzerland, Norway, Canada, India, Japan, Australia, Singapore, the UAE, Saudi Arabia and Turkey. Paid plans add historical rates by date and regional exceptions by postcode.",
   "main": "index.js",
   "types": "index.d.ts",
   "sideEffects": false,
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }

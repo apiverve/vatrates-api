@@ -30,7 +30,7 @@ class vatratesWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/vatrates';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"country":{"type":"string","required":true,"minLength":2,"maxLength":2},"date":{"type":"string","required":false,"format":"date"},"postcode":{"type":"string","required":false}};
+        this.validationRules = {"country":{"type":"string","required":true,"minLength":2,"maxLength":60},"date":{"type":"string","required":false,"format":"date"},"postcode":{"type":"string","required":false}};
     }
 
     /**
