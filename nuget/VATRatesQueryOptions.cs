@@ -11,7 +11,7 @@ namespace APIVerve.API.VATRates
     public class VATRatesQueryOptions
     {
         /// <summary>
-        /// ISO 2-letter country code (e.g., DE, FR, ES)
+        /// ISO 2-letter country code (e.g., DE, FR, ES). EL, XI, 3-letter codes and English country names are also accepted
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }

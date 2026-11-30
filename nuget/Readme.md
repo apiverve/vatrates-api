@@ -1,7 +1,7 @@
 VAT Rates API
 ============
 
-VAT Rates is a European VAT rates API: send a two-letter country code and get the current VAT rates for that country as JSON, with the full standard, reduced, super-reduced and parking set for EU members plus the UK, and standard rates for non-EU countries such as Switzerland and Norway. Paid plans add historical rates by date and regional exceptions by postcode.
+VAT Rates is a European VAT rates API: send a two-letter country code and get the current VAT rates for that country as JSON, with the full standard, reduced, super-reduced and parking set for EU members plus the UK, and standard VAT/GST rates for non-EU countries such as Switzerland, Norway, Canada, India, Japan, Australia, Singapore, the UAE, Saudi Arabia and Turkey. Paid plans add historical rates by date and regional exceptions by postcode.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.VATRates.svg)](https://www.nuget.org/packages/APIVerve.API.VATRates)
